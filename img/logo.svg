@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 50" width="180" height="50">
+  <circle cx="25" cy="25" r="20" fill="#ff6f61"/>
+  <path d="M15 27 L35 19 L27 35 L24 28 Z" fill="#ffffff"/>
+  <text x="54" y="32" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Подорожі</text>
+</svg>
